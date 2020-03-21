@@ -5,6 +5,6 @@ Nelle wiki puoi ospitare la documentazione per il tuo repository in un wiki, in 
 Ogni repository e dotata di una sezione per la documentazione di hosting, chiamata wiki. Le persone possono usare la wiki della tua repository per condividere contenuti a lunga durata, come le funzionalità o addirittura come lo hai progettato e tutto il procedimento che si nasconde dietro alla sua progettazione.
 Mentre il file README indica rapidamente cosa può fare il tuo progetto le wiki sono vere parti di documentazione, che entrano nel dettaglio sul progetto.
 
-* Creare una nuova pagina wiki
+* [Creare una nuova pagina di wiki](https://github.com/CristianMora12/ProgettoGitADistanza/wiki/Creazione)
 * 
 

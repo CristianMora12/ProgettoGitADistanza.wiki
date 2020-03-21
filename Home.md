@@ -6,5 +6,5 @@ Ogni repository e dotata di una sezione per la documentazione di hosting, chiama
 Mentre il file README indica rapidamente cosa può fare il tuo progetto le wiki sono vere parti di documentazione, che entrano nel dettaglio sul progetto.
 
 * [Creare una nuova pagina di wiki](https://github.com/CristianMora12/ProgettoGitADistanza/wiki/Creazione)
-* 
+* [Eliminare una pagina](https://github.com/CristianMora12/ProgettoGitADistanza/wiki/Eliminazione)
 

@@ -7,4 +7,10 @@ Mentre il file README indica rapidamente cosa può fare il tuo progetto le wiki 
 
 * [Creare una nuova pagina di wiki](https://github.com/CristianMora12/ProgettoGitADistanza/wiki/Creazione)
 * [Eliminare una pagina](https://github.com/CristianMora12/ProgettoGitADistanza/wiki/Eliminazione)
+* wiki alimentato da markdown: link interni ed esterni 
+* come aggiungere una barra laterale e un pie di pagina
+* Esaminare la cronologia dei commit di una pagina wiki e tornare a uno stato
+  precedente.
+
+
 

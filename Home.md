@@ -8,7 +8,7 @@ Mentre il file README indica rapidamente cosa può fare il tuo progetto le wiki 
 * [Creare una nuova pagina di wiki](https://github.com/CristianMora12/ProgettoGitADistanza/wiki/Creazione)
 * [Eliminare una pagina](https://github.com/CristianMora12/ProgettoGitADistanza/wiki/Eliminazione)
 * [Wiki alimentato da markdown: link interni ed esterni](https://github.com/CristianMora12/ProgettoGitADistanza/wiki/Link)
-* come aggiungere una barra laterale e un pie di pagina
+* [Come aggiungere una barra laterale e un piè di pagina](https://github.com/CristianMora12/ProgettoGitADistanza/wiki/Footer-&-sidebar)
 * Esaminare la cronologia dei commit di una pagina wiki e tornare a uno stato
   precedente.
 

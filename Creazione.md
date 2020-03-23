@@ -35,7 +35,7 @@ Le wiki facendo parte dei repository Git, possono essere modificate anche localm
 
 Clonare una wiki localmente è molto semplice, grazie all'apposito URL fornito da Git basterà digitare il seguente comando:
 
-$ git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.wiki.git(link della wiki)
+$ git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.wiki.git (link della wiki)
 
 Una volta clonata si potrà modificare la wiki a proprio piacimento, ma solo le modifiche che verranno inviate al branch master verranno effettivamente visualizzate.
 

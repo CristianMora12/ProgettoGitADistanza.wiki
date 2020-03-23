@@ -17,7 +17,7 @@ Puoi aggiungere e modificare pagine wiki direttamente su GitHub o localmente usa
 
 7. Conferma i passaggi effettuati facendo clic su **Salva pagina**.
 
-### modifica pagine da GitHub
+### Modifica pagine da GitHub
 1. Sulla pagina principale del profilo di GitHub, vai alla pagina principale del repository, Sotto il nome del tuo repository, clicca sulla sezione **Wiki**.
 
 2. Ora ti troverai sulla pagina principale della wiki, in alto a destra appariranno due tasti uno per modificare il contenuto della pagina("Edit") ed uno per creare una nuova pagina("New Page") 

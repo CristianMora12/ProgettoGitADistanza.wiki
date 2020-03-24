@@ -22,3 +22,5 @@ GitHub fornisce la possibilità di creare Footer e Sidebar personalizzate che ut
 4. Digita un messaggio in fondo alla pagina, per descrivere il commit che stai aggiungendo.
 
 5. Conferma i passaggi effettuati facendo clic su **Salva pagina**.
+
+Questo è un semplice [tutorial](https://www.youtube.com/watch?v=bnMl0d-RcPQ) che spiega le basi per la creazione di una wiki basilare compresi Footer e Sidebar.

@@ -13,5 +13,7 @@ Le wiki sono disponibili al pubblico nei repository pubblici e sono limitati all
 * [Come aggiungere una barra laterale e un piè di pagina](https://github.com/CristianMora12/ProgettoGitADistanza/wiki/Footer-&-sidebar)
 * [Esaminare la cronologia dei commit di una pagina wiki e tornare a uno stato precedente.](https://github.com/CristianMora12/ProgettoGitADistanza/wiki/Cronologia-comit)
 
+![](https://www.gooddata.com/sites/default/files/images/featured_logo_github_1.png)
+
 
 
